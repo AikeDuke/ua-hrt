@@ -5,7 +5,10 @@
 {%- endmacro %}
 
 {% macro renderSidebarCategory(name) -%}
-<button class="sidebar-category">{{ name }}</button>
+<button class="sidebar-category"
+    onclick="this.classList.toggle('active'); this.nextElementSibling.classList.toggle('active');">
+    {{ name }}
+</button>
 <div class="sidebar-category-content">
     <ul>
         {%- for entry in collections[name] | sortByOrder %}

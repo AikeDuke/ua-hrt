@@ -6,13 +6,6 @@ if (window.location.href.includes("mtf")) {
 
 const sidebar = document.getElementById("sidebar");
 
-var category_list = document.getElementsByClassName("sidebar-category");
-for (i = 0; i < category_list.length; i++) {
-    category_list[i].addEventListener("click", function () {
-        this.classList.toggle("active");
-        this.nextElementSibling.classList.toggle("active");
-    });
-}
 var article_list = sidebar.getElementsByTagName("a");
 for (i = 0; i < article_list.length; i++) {
     if (article_list[i].href === window.location.href) {
