@@ -15,7 +15,13 @@
     <title>{{ title }} | UA HRT</title>
 </head>
 
-<body>
+{% if 'mtf' in page.url %}
+{% set body_class = 'mtf' %}
+{% elif 'ftm' in page.url %}
+{% set body_class = 'mtf' %}
+{% endif %}
+
+<body class="{{ body_class }}">
     <a id="skip-link" href="#main">Перейти до основного контенту</a>
     {% include "templates/sidebar.njk" %}
     <main id="main">

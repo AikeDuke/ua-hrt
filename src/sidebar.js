@@ -1,9 +1,3 @@
-if (window.location.href.includes("mtf")) {
-    document.getElementsByTagName("body")[0].classList.add("mtf");
-} else if (window.location.href.includes("ftm")) {
-    document.getElementsByTagName("body")[0].classList.add("ftm");
-}
-
 const sidebar = document.getElementById("sidebar");
 
 var article_list = sidebar.getElementsByTagName("a");
